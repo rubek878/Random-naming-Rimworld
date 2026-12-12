@@ -24,3 +24,6 @@ Copy this folder into `RimWorld/Mods`.
 Clones (Continued) by Zaljerem, original Clones mod by DimonSever000. This addon does not include any of their code or assets.
 
 Author: Rubek
+
+## AI disclosure
+This mod was made with the help of artificial intelligence (AI).
