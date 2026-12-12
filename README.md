@@ -18,7 +18,7 @@ RimWorld 1.7, Biotech, Harmony and Clones (Continued). Load it after Clones.
 Only newly born clones are affected. Safe to add to an existing save.
 
 ## Install
-Copy this folder into `RimWorld/Mods`, or subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854584022).
+Copy this folder into `RimWorld/Mods`.
 
 ## Credits
 Clones (Continued) by Zaljerem, original Clones mod by DimonSever000. This addon does not include any of their code or assets.
