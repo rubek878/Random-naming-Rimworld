@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Clone Auto Number</name>
+	<author>Rubek</author>
+	<packageId>rubek.cloneautonumber</packageId>
+	<modVersion>1.0.0</modVersion>
+	<supportedVersions>
+		<li>1.7</li>
+	</supportedVersions>
+	<description>Addon for Clones (Continued) by Zaljerem.
+
+Tired of naming every clone by hand? Every clone born in a growth vat is named automatically with a running number, for example CT-0001, CT-0002, CT-0003 and so on. The whole name is just the label, so there is no random first name, nickname or surname left over.
+
+You can still rename a clone at any time with the vanilla "Name baby" dialog.
+
+Features:
+- Custom prefix (letters and digits, up to 6 characters): CT, CG, TT, ...
+- Choose how many digits the number has (1 to 5).
+- Optional random numbers instead of counting up. Random numbers never repeat a name that is already used.
+- Every prefix has its own counter, so switching to a new prefix starts again from 1.
+- Settings are in Options -> Mod options -> Clone Auto Number.
+
+Notes:
+- Requires Harmony and Biotech. It is meant for Clones (Continued): https://steamcommunity.com/sharedfiles/filedetails/?id=3345952961 - without that mod this addon does nothing. Load it after Clones.
+- Only newly born clones are affected. Clones that already exist keep their names.
+- Safe to add to an existing save. Removing it only stops new clones from being named automatically.
+- Made for RimWorld 1.7.
+
+Credits: Clones (Continued) by Zaljerem, original Clones mod by DimonSever000. This addon does not include any of their code or assets.</description>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		</li>
+		<li>
+			<packageId>Ludeon.RimWorld.Biotech</packageId>
+			<displayName>Biotech</displayName>
+			<steamWorkshopUrl>https://store.steampowered.com/app/1826140/RimWorld__Biotech/</steamWorkshopUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>brrainz.harmony</li>
+		<li>zal.clones</li>
+	</loadAfter>
+</ModMetaData>

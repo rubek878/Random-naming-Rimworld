@@ -1,0 +1,4 @@
+1.0.0
+- First release.
+- Clones born in a growth vat are named automatically (default CT-0001, CT-0002, ...).
+- Mod options: prefix, number of digits, random numbers.
